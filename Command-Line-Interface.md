@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/resamsel/translatr/master/install.s
 
 # Usage
 
-To use Translatr CLI we need a .translatr.yml config file. Create one in any directory that you want to enable the CLI. Translatr will then use that file as configuration.
+To use Translatr CLI we need a [.translatr.yml](../.translatr.yml) config file. Create one in any directory that you want to enable the CLI. Translatr will then use that file as configuration.
 
 ## Example .translatr.yml for Play messages
 
