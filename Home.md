@@ -4,6 +4,8 @@ A modern and intuitive i18n tool. Translatr simplifies i18n for developers and t
 
 [Demo Installation](http://translatr.resamsel.com/)
 
+![Project Overview Example](images/project.png "Project Overview Example")
+
 # Features
 
 1. Translation management within projects
