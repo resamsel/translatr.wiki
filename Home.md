@@ -30,7 +30,7 @@ Easily import your existing i18n files into your locale. Translatr will create a
 
 ## User Management
 
-This is not yet another platform where you need a user account. Just use your existing Facebook, Google, Twitter, Github account and start working.
+This is not yet another platform where you need a user account. Just use your existing Facebook, Google, Twitter, Github account and start working. You can even integrate a Keycloak server with Translatr that manages users.
 
 ## Collaboration
 
